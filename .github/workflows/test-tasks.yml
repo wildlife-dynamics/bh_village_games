@@ -21,7 +21,7 @@ jobs:
       - uses: prefix-dev/setup-pixi@v0.8.1
         with:
           pixi-version: v0.60.0
-          
+
       - name: Install ecoscope runner
         run: pip install ecoscope-workflows-runner==0.22.18
 
