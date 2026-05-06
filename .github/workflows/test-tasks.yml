@@ -24,4 +24,4 @@ jobs:
 
       - name: Run tests (pytest)
         run: |
-          pixi run --manifest-path pixi.toml pytest-${{ matrix.python-version }}
+          pixi run --manifest-path pixi.toml -e compile pytest -vv
