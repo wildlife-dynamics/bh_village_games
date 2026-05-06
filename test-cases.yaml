@@ -1,3 +1,5 @@
+case1:
+  params: test-cases/case1/param.yaml
 # base:
 #   name: Base Test Case
 #   mock_io: true
