@@ -18,6 +18,7 @@ hatch-vcs = ">=0.5.0,<0.6"
 playwright = ">=1.58.1,<2"
 python = "3.12.*"
 typing-extensions = ">=4.12.0"
+pytest = ">=9.0.3,<10"
 
 [feature.compile.dependencies]
 ecoscope-workflows-ext-bh-village-games = { version = "0.0.5.*", channel = "https://repo.prefix.dev/ecoscope-workflows-custom/" }
@@ -29,8 +30,8 @@ pyproj = "*"
 rtree = "*"
 matplotlib = ">=3.7"
 
-ecoscope-workflows-core = "0.22.17.*"
-ecoscope-workflows-ext-ecoscope = "0.22.17.*"
+ecoscope-workflows-core = "0.22.18.*"
+ecoscope-workflows-ext-ecoscope = "0.22.18.*"
 ecoscope-workflows-ext-custom = "0.0.28.*"
 ecoscope-workflows-ext-ste = "0.0.18.*"
 ecoscope-workflows-ext-bahari-hai = "0.0.21.*"

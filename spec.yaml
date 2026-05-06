@@ -2,10 +2,10 @@ id: village_games
 
 requirements:
   - name: ecoscope-workflows-core
-    version: "0.22.17"
+    version: "0.22.18"
     channel: https://repo.prefix.dev/ecoscope-workflows/
   - name: ecoscope-workflows-ext-ecoscope
-    version: "0.22.17"
+    version: "0.22.18"
     channel: https://repo.prefix.dev/ecoscope-workflows/
   - name: ecoscope-workflows-ext-custom
     version: "0.0.28.*"

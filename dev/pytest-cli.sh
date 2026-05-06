@@ -149,8 +149,7 @@ run_single_test_case() {
 
     # Extract params for this test case
     params_file="${results_dir}/params.yaml"
-    param_path=$(yq e ".${test_case}.params" "$test_cases_file")
-    cat "$param_path" > "$params_file"
+    yq e ".${test_case}.params" "$test_cases_file" > "$params_file"
 
     if [ "$quiet" = false ]; then
         echo "Extracted params:"

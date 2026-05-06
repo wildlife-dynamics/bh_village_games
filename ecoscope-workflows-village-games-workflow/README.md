@@ -6,14 +6,14 @@
 ```yaml
 # fingerprint:
 artifacts_sha256_basic: 3e92bd65ee4907cc9d76edb5e3f289b3fdffc5d6b3be4d898abe14cb673217c9
-artifacts_sha256_strict: c08fef8da0ec95a61d99d049aa102ad35a12486bbf0aa2cdff9b6f623a26aadf
+artifacts_sha256_strict: 80e422e1c132bc7f0fe39f7447300f7afe7d8fdc7730248b6200e2f8e40ebb04
 installed_requirements:
 - channel: https://repo.prefix.dev/ecoscope-workflows/
   name: ecoscope-workflows-core
-  version: {version: ==0.22.17}
+  version: {version: ==0.22.18}
 - channel: https://repo.prefix.dev/ecoscope-workflows/
   name: ecoscope-workflows-ext-ecoscope
-  version: {version: ==0.22.17}
+  version: {version: ==0.22.18}
 - channel: https://repo.prefix.dev/ecoscope-workflows-custom/
   name: ecoscope-workflows-ext-custom
   version: {version: ==0.0.28}
@@ -37,7 +37,7 @@ installed_requirements:
   version: {version: ==1.1.3}
 - channel: conda-forge
   name: docxtpl
-  version: {version: ==0.17.0}
+  version: {version: ==0.11.5}
 - channel: conda-forge
   name: matplotlib
   version: {version: ==3.10.9}
