@@ -34,7 +34,7 @@ ecoscope-workflows-ext-ecoscope = "0.22.17.*"
 ecoscope-workflows-ext-custom = "0.0.28.*"
 ecoscope-workflows-ext-ste = "0.0.18.*"
 ecoscope-workflows-ext-bahari-hai = "0.0.21.*"
-ecoscope-workflows-runner = "0.22.18.*"
+
 
 [environments]
 compile = { features = ["compile"], no-default-feature = true }
