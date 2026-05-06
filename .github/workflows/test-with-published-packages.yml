@@ -56,7 +56,7 @@ jobs:
           fi
 
           echo "✅ spec.yaml validation passed"
-      
+
       - name: Validate test-cases.yaml
         run: |
           TEST_CASES_FILE="workflows/${{ matrix.workflow }}/test-cases.yaml"
