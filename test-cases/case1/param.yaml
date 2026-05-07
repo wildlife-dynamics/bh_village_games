@@ -1,0 +1,16 @@
+# ══════════════════════════════════════════════════════════════════════════════
+# Bahari Hai — Village Games param.yaml
+# ══════════════════════════════════════════════════════════════════════════════
+
+workflow_details:
+  name: "village_games"
+
+time_range:
+  timezone:
+    label: UTC
+    tzCode: UTC
+    name: UTC
+    utc: '+03:00'
+  time_format: '%d %b %Y %H:%M:%S'
+  since: '2024-01-01T00:00:00.000Z'
+  until: '2024-12-31T23:59:00.000Z'
